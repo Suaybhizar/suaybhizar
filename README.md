@@ -1,10 +1,8 @@
 <div align="center">
 
-# Merhaba, ben Şuayb Hızar 👋
+# Merhaba, ben Şuayb 👋
 
-**.NET Backend Developer · Sağlık Bilişimi (M.Sc.) · AI & Machine Learning**
-
-ASP.NET Core ile katmanlı, ölçeklenebilir web uygulamaları geliştiriyorum; yapay zekâ destekli yazılım alanında kendimi büyütüyorum.
+Backend tarafında .NET ile çalışıyorum, son zamanlarda Python ve yapay zekâ üzerine yoğunlaşıyorum.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suayb-hizar-430630146/)
 [![Email](https://img.shields.io/badge/Email-Suaybhizar@hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Suaybhizar@hotmail.com)
@@ -14,29 +12,28 @@ ASP.NET Core ile katmanlı, ölçeklenebilir web uygulamaları geliştiriyorum; 
 
 ---
 
-## 🧑‍💻 Hakkımda
+## Hakkımda
 
-- 🎓 **Sağlık Bilişimi Yüksek Lisans** — Üsküdar Üniversitesi (GNO 3.88/4.00)
-- 🧠 Tez: **EEG sinyallerinden makine öğrenmesi ile sınıflandırma** (Go/No-Go görevi · SVM, LDA, Random Forest)
-- 🏗️ **ASP.NET Core** ile Onion Architecture, CQRS, MediatR ve JWT kullanan kurumsal düzeyde projeler geliştiriyorum
-- 🤖 Şu an odak: **Python, yapay zekâ destekli yazılım geliştirme ve AI ajanları**
-- 📚 Açıköğretim **Yapay Zekâ Destekli Kodlama** programında eğitime devam ediyorum
-- 🤝 Açık olduğum işbirlikleri: .NET backend, sağlık bilişimi ve AI projeleri
+Üsküdar Üniversitesi'nde Sağlık Bilişimi yüksek lisansı yaptım. Tezimde Go/No-Go görevi sırasında kaydedilen EEG sinyallerini SVM, LDA ve Random Forest ile sınıflandırdım. Makine öğrenmesine ilgim de buradan başladı.
+
+Yazılım tarafında çoğunlukla ASP.NET Core ile uğraşıyorum. Onion Architecture, CQRS ve JWT gibi konuları aşağıdaki projelerde uygulayarak öğrendim. Şu an Açıköğretim'de Yapay Zekâ Destekli Kodlama okuyorum, bir yandan da Python çalışıyorum.
+
+Bir projede birlikte çalışmak istersen e-posta ya da LinkedIn üzerinden ulaşabilirsin.
 
 ---
 
-## 🚀 Öne Çıkan Projeler
+## Projeler
 
-| Proje | Açıklama | Teknolojiler |
+| Proje | Ne yapıyor | Kullandıklarım |
 |---|---|---|
-| 🚗 **[CarBook](https://github.com/Suaybhizar/CarBook)** | Onion Architecture ile araç kiralama platformu: Web API + MVC arayüz, admin paneli, gerçek zamanlı istatistikler | .NET 8 · CQRS · MediatR · JWT · SignalR · EF Core |
-| 🏨 **[HotelReservationProject](https://github.com/Suaybhizar/HotelReservationProject)** | API tüketen otel rezervasyon sistemi: kimlik/rol yönetimi, mail gönderimi, RapidAPI entegrasyonu | ASP.NET Core · Identity · JWT · FluentValidation · AutoMapper |
-| 🔧 **[OtoServis](https://github.com/Suaybhizar/OtoServis)** | Oto servis yönetim sistemi ve kurumsal web sitesi | ASP.NET MVC 5 · N-Tier · EF Code First |
-| 📘 **[.NET Yazılım Uzmanlığı](https://github.com/Suaybhizar/VisualStudio2019YazilimUzmanligiEgitimi)** | 100+ uygulama içeren C#, WPF, WinForms, ADO.NET, EF ve web temelleri arşivi | C# · WPF · SQL Server · HTML/CSS/JS |
+| **[CarBook](https://github.com/Suaybhizar/CarBook)** | Araç kiralama sitesi. API ve MVC arayüzü ayrı, admin panelindeki istatistikler SignalR ile anlık güncelleniyor. | .NET 8, CQRS, MediatR, JWT, SignalR, EF Core |
+| **[HotelReservationProject](https://github.com/Suaybhizar/HotelReservationProject)** | Otel rezervasyon sistemi. Arayüz, API'yi HttpClient ile kullanıyor. Kullanıcı/rol yönetimi, mail gönderimi ve RapidAPI entegrasyonu var. | ASP.NET Core, Identity, JWT, FluentValidation, AutoMapper |
+| **[OtoServis](https://github.com/Suaybhizar/OtoServis)** | Oto servis takip sistemi ve firma sitesi. | ASP.NET MVC 5, N-Tier, EF Code First |
+| **[.NET Yazılım Uzmanlığı](https://github.com/Suaybhizar/VisualStudio2019YazilimUzmanligiEgitimi)** | Eğitim boyunca yazdığım 100'den fazla küçük uygulama. | C#, WPF, WinForms, ADO.NET, EF |
 
 ---
 
-## 🛠️ Teknoloji Yığını
+## Kullandığım araçlar
 
 **Backend**
 
@@ -52,7 +49,7 @@ ASP.NET Core ile katmanlı, ölçeklenebilir web uygulamaları geliştiriyorum; 
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-**Frontend & Mobil**
+**Frontend ve mobil**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -61,13 +58,13 @@ ASP.NET Core ile katmanlı, ölçeklenebilir web uygulamaları geliştiriyorum; 
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-**AI & Veri**
+**Yapay zekâ ve veri**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
-**Araçlar**
+**Geliştirme ortamı**
 
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -75,27 +72,21 @@ ASP.NET Core ile katmanlı, ölçeklenebilir web uygulamaları geliştiriyorum; 
 
 ---
 
-## 🏗️ Mimari & Yaklaşımlar
+## Sertifikalar
 
-`Onion Architecture` · `CQRS` · `Mediator Pattern` · `Repository Pattern` · `N-Tier Architecture` · `SOLID` · `RESTful API` · `JWT Authentication` · `Real-time (SignalR)`
-
----
-
-## 📜 Sertifikalar
-
-- YÖK — Yapay Zekâ ve Makine Öğrenmesi
-- YÖK — Panel Veri Analizi
-- UzaktanEgitim.com — C# .NET Yazılım Uzmanlığı
-- Udemy — ASP.NET Core 8 Onion Architecture (CarBook) · ASP.NET Core API Consume & RapidAPI · ASP.NET MVC 5 Oto Servis
+- YÖK: Yapay Zekâ ve Makine Öğrenmesi
+- YÖK: Panel Veri Analizi
+- UzaktanEgitim.com: C# .NET Yazılım Uzmanlığı
+- Udemy: ASP.NET Core 8 Onion Architecture (CarBook), ASP.NET Core API Consume & RapidAPI, ASP.NET MVC 5 Oto Servis
 
 ---
 
 <div align="center">
 
-### 🇬🇧 In English
+### In English
 
-I'm a **.NET backend developer** with an **M.Sc. in Health Informatics**. I build layered, scalable web applications with **ASP.NET Core** (Onion Architecture, CQRS, MediatR, JWT, SignalR) and I'm growing into **AI-assisted software development** with Python and machine learning. My master's thesis applied ML (SVM, LDA, Random Forest) to **EEG signal classification**.
+I'm a backend developer working mostly with .NET and ASP.NET Core. I have an M.Sc. in Health Informatics. My thesis was about classifying EEG signals with machine learning. These days I'm spending most of my time on Python and AI.
 
-📫 Open to collaboration on .NET, health-tech and AI projects — [reach out](mailto:Suaybhizar@hotmail.com).
+If you'd like to work together, feel free to [email me](mailto:Suaybhizar@hotmail.com).
 
 </div>
